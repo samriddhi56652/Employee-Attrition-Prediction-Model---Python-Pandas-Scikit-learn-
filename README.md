@@ -69,7 +69,7 @@ Ability to capture feature interactions
 Reduced overfitting compared to a single decision tree
 Extracted feature importance for interpretation.
 
-11) Model Evaluation
+# Model Evaluation
 Evaluated models using classification_report, which includes:
 Precision
 Recall
@@ -77,7 +77,7 @@ F1-score
 Support
 Compared results between Logistic Regression and Random Forest for model selection.
 
-12) Feature Importance & Key Drivers
+# Feature Importance & Key Drivers
 Extracted Random Forest feature importance to identify major attrition predictors.
 Key drivers identified:
 Grade
@@ -86,16 +86,15 @@ Reporting Authority
 Role
 Age
 
-13) Visualization of Feature Importance
+# Visualization of Feature Importance
 Generated a matplotlib bar chart of the top 10 most important predictors.
 Purpose:
 Improve interpretability
 Present ML results in a report-ready format
 
-14) Business Interpretation (Link to Power BI Findings)
+# Business Interpretation (Link to Power BI Findings)
 Predictive results indicate attrition is influenced primarily by:
 Structural factors (Grade, Tenure)
 Managerial influence (Reporting Authority)
 Job role pressure (Role)
-
 Performance and reward variables (Rating, Hike) showed lower importance, suggesting attrition is not purely driven by incentives.
